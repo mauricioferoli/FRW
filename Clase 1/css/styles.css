@@ -1,0 +1,73 @@
+header {
+    height: 10vh;
+    display: flex;
+    justify-content: space-around;
+
+    & picture {
+        height: 100%;
+        display: flex;
+        align-items: center;
+
+        & img {
+            height: 70%;
+            width: 70%;
+        }
+    }
+
+    & nav {
+        justify-content: center;
+        align-items: center;
+
+        & ul {
+            display: flex;
+            gap: 1rem;
+
+            & li {
+                list-style: none;
+
+                &:hover {
+                    cursor: pointer;
+                    font-weight: bold;
+                }
+            }
+        }
+    }
+
+    & div:last-child {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+
+        & a {
+            font-weight: bolder;
+            color: black;
+            text-decoration: none;
+        }
+
+        & button:first-of-type {
+            color: white;
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 999px;
+        }
+    }
+}
+
+#banner {
+    background-image: url(https://atonom.ai/assets/home_hero_bg_v3-1rsppgto.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 90vh;
+
+    & article {
+        position: relative;
+        top: 25%;
+        width: 50%;
+    }
+
+    & button {
+        border: none;
+        border-radius: 5px;
+    }
+}
