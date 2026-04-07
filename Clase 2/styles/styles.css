@@ -1,0 +1,46 @@
+/*  *{
+
+}
+body{
+
+}*/
+head{
+    height: 15vh;
+    background-color:  rgb(255, 255, 63);
+}
+#carousel{
+    height: 50vh;
+    background-image: url(https://http2.mlstatic.com/D_NQ_807555-MLA109937034685_042026-OO.webp);
+    background-size: cover; 
+    background-repeat: no-repeat;
+    background-position: top center;
+}
+#dinamic-acces{
+    position: relative;
+    top: -5vh;
+    & div[class*=col]{
+        height: 40vh;
+        background-color: silver;
+        background-clip: content-box;
+    }
+}
+#discovery{
+    & div[class*=col]{
+        height: 35vh;
+        width: 42.538vw;
+        background-color: red;
+        background-clip: content-box;
+        & img{
+            height: 40%;
+        }
+        & p{
+            font-size: 8px;
+        }
+        & span{
+            font-size: 8px;
+        }
+       /* & button{
+            width: 2vw;
+        }   */
+    }
+}
